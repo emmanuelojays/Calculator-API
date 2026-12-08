@@ -12,3 +12,15 @@ def home():
     return {
         "message": "Welcome to CalcFlow API"
     }
+
+@app.get("/add")
+def add(a: float, b: float):
+    result = a + b
+
+    return {
+        "operation": "add",
+        "a": a,
+        "b": b,
+        "result": result
+    }
+
