@@ -8,7 +8,12 @@ The goal is to strengthen my understanding of Python, REST APIs, query parameter
 
 ## 📌 Project Status
 
-🚧 Currently in development.
+✅ Version 1.0.0 completed.
+
+All core mathematical operations, input validation,
+division-by-zero error handling, interactive API
+documentation and health checks have been implemented
+and manually tested.
 
 ## 🛠️ Technologies
 
@@ -115,6 +120,34 @@ Through this project, I aim to develop a practical understanding of:
 - CI/CD automation
 - Cloud deployment
 - Frontend calculator interface
+
+## ⚙️ Development Progress
+
+- [x] Create GitHub repository
+- [x] Set up GitHub Codespaces
+- [x] Create virtual environment
+- [x] Install dependencies
+- [x] Configure FastAPI
+- [x] Implement welcome endpoint
+- [x] Implement addition
+- [x] Implement subtraction
+- [x] Implement multiplication
+- [x] Implement division
+- [x] Implement error handling
+- [x] Implement health check
+- [x] Test all API endpoints
+- [x] Complete documentation
+
+## 📸 Screenshots
+
+### API Documentation
+
+![Swagger UI](screenshots/swagger-ui.png)
+
+### Successful Calculation
+
+![Successful Calculation](screenshots/successful-calculation.png)
+
 
 ## 🚀 How to Run the Project
 
